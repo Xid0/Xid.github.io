@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper</title>
+    <link rel="stylesheet" href="stile.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="panel converter-panel">
+            <h2>Конвертер</h2>
+            <div class="control-group">
+                <label>Из системы:</label>
+                <select id="conv-from-base" class="base-select"></select>
+            </div>
+            <div class="control-group">
+                <label>Число:</label>
+                <input type="text" id="conv-input" placeholder="Введите число" spellcheck="false">
+            </div>
+            <div class="control-group">
+                <label>В систему:</label>
+                <select id="conv-to-base" class="base-select"></select>
+            </div>
+            <div class="control-group result-group">
+                <label>Результат:</label>
+                <div class="result-with-button">
+                    <input type="text" id="conv-result" readonly>
+                    <button id="transfer-btn" title="Перенести в калькулятор">→</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel calculator-panel">
+            <h2>Калькулятор</h2>
+            <div class="control-group">
+                <label>Ввод:</label>
+                <input type="text" id="calc-input" placeholder="0" spellcheck="false">
+            </div>
+            <div class="control-group">
+                <label>Ответ:</label>
+                <input type="text" id="calc-answer" readonly value="0">
+            </div>
+            <div class="control-group base-and-equals">
+    			<label>Система:</label>
+    			<div class="base-equals-wrapper">
+        			<select id="calc-base" class="base-select"></select>
+        			<button id="calc-clear" class="clear-btn" title="Очистить (C)">C</button>
+        			<button id="calc-equals" class="equals-btn">=</button>
+    			</div>
+			</div>
+            <div class="operations">
+                <button class="op-btn" data-op="+">+</button>
+                <button class="op-btn" data-op="-">−</button>
+                <button class="op-btn" data-op="*">×</button>
+                <button class="op-btn" data-op="/">÷</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
