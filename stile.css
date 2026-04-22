@@ -62,7 +62,9 @@
     margin: 0;
     padding: 0;
 }
-
+html {
+    background: #000;
+}
 body {
     font-family: 'Segoe UI', 'Roboto', system-ui, sans-serif;
     background: linear-gradient(120deg, var(--grad-start) 20%, var(--grad-end) 100%);
@@ -72,6 +74,7 @@ body {
     align-items: center;
     padding: 20px;
     color: var(--text-color);
+    margin: 0;
 }
 
 .app-container {
